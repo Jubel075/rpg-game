@@ -1,0 +1,20 @@
+{
+  "jaw_worm": {
+    "name": "Jaw Worm",
+    "max_hp": 40,
+    "moves": [
+      {"kind": "damage", "amount": 11},
+      {"kind": "block", "amount": 6},
+      {"kind": "damage", "amount": 7}
+    ]
+  },
+  "cultist": {
+    "name": "Cultist",
+    "max_hp": 48,
+    "moves": [
+      {"kind": "weak", "amount": 1},
+      {"kind": "damage", "amount": 6},
+      {"kind": "damage", "amount": 6}
+    ]
+  }
+}
